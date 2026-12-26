@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+    <channel id="CCTV-1">
+        <display-name lang="zh">CCTV-1</display-name>
+    </channel>
+    <channel id="CCTV-12">
+        <display-name lang="zh">CCTV-12</display-name>
+    </channel>
+    <channel id="CCTV-13">
+        <display-name lang="zh">CCTV-13</display-name>
+    </channel>
+    <channel id="CCTV-14">
+        <display-name lang="zh">CCTV-14</display-name>
+    </channel>
+    <channel id="CCTV-2">
+        <display-name lang="zh">CCTV-2</display-name>
+    </channel>
+    <channel id="CCTV-3">
+        <display-name lang="zh">CCTV-3</display-name>
+    </channel>
+    <channel id="CCTV-5">
+        <display-name lang="zh">CCTV-5</display-name>
+    </channel>
+    <channel id="CCTV-5+">
+        <display-name lang="zh">CCTV-5+</display-name>
+    </channel>
+    <channel id="CCTV-8">
+        <display-name lang="zh">CCTV-8</display-name>
+    </channel>
+    <channel id="内蒙古卫视">
+        <display-name lang="zh">内蒙古卫视</display-name>
+    </channel>
+    <channel id="北京卫视">
+        <display-name lang="zh">北京卫视</display-name>
+    </channel>
+    <channel id="四川卫视">
+        <display-name lang="zh">四川卫视</display-name>
+    </channel>
+    <channel id="天津卫视">
+        <display-name lang="zh">天津卫视</display-name>
+    </channel>
+    <channel id="山西卫视">
+        <display-name lang="zh">山西卫视</display-name>
+    </channel>
+    <channel id="广西卫视">
+        <display-name lang="zh">广西卫视</display-name>
+    </channel>
+    <channel id="新疆卫视">
+        <display-name lang="zh">新疆卫视</display-name>
+    </channel>
+    <channel id="江苏卫视">
+        <display-name lang="zh">江苏卫视</display-name>
+    </channel>
+    <channel id="江西卫视">
+        <display-name lang="zh">江西卫视</display-name>
+    </channel>
+    <channel id="浙江卫视">
+        <display-name lang="zh">浙江卫视</display-name>
+    </channel>
+    <channel id="深圳卫视">
+        <display-name lang="zh">深圳卫视</display-name>
+    </channel>
+    <channel id="湖南卫视">
+        <display-name lang="zh">湖南卫视</display-name>
+    </channel>
+    <channel id="广东新闻">
+        <display-name lang="zh">广东新闻</display-name>
+    </channel>
+    <channel id="广州竞赛">
+        <display-name lang="zh">广州竞赛</display-name>
+    </channel>
+    <channel id="广州综合">
+        <display-name lang="zh">广州综合</display-name>
+    </channel>
+</tv>
